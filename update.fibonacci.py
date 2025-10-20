@@ -1,7 +1,8 @@
 #Lab 3 Part 1: Fibonacci Sequence
-# Setting up the loop
-while True: # starts the infintie loop
-    input = input("Enter the number of terms: ") # getting the user input for the amount of terms
+# setting up a function
+def get_user_input():
+    while True: # starts the infintie loop
+        input = input("Enter the number of terms: ") # getting the user input for the amount of terms
     try: # using try to get any errors from the input and then it goes to either the first if or the except error
         terms = int(input)  # takes the input and puts it into an integer
         if terms <= 0: # checks if it is a non-positive integer
